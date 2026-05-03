@@ -1,0 +1,24 @@
+# Miljøvariabler – MÅ ALDRIG pushes
+.env
+.env.*
+!.env.example
+
+# Maven
+backend/target/
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
